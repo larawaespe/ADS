@@ -1,10 +1,9 @@
 package ch.zhaw.ads;
 
-import java.util.List;
-
 public class MySortedList extends MyList{
 
     @Override
+    @SuppressWarnings("unchecked")
     public boolean add(Object o){
         ListNode newNode = new ListNode(o);
         ListNode actualNode = head.next;
